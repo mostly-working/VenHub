@@ -134,7 +134,7 @@ VenHub’s own contributions to the data are licensed under [CC BY 4.0](LICENSE-
 Compiled by VenHub (https://venhub.dev) from public announcements and other linked sources.
 ```
 
-For corrections, [open an issue](https://github.com/mostly-working/venhub/issues) with the record and its source. [Contributing](CONTRIBUTING.md) · [Privacy](https://venhub.dev/privacy)
+For corrections, [open an issue](https://github.com/mostly-working/venhub/issues) with the record and its source. For anything else, write to [venhub@mostlyworking.tech](mailto:venhub@mostlyworking.tech). [Contributing](CONTRIBUTING.md) · [Privacy](https://venhub.dev/privacy)
 
 ## Not affiliated
 
