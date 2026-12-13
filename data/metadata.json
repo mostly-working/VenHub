@@ -1,6 +1,6 @@
 {
   "limits.csv": {
-    "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
+    "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors. Free for personal use, no credit needed. If you publish this data or use it in a public project, please add a visible link: \"Data from VenHub\" (https://venhub.dev). A nofollow link is fine.",
     "columns": [
       "id",
       "vendor",
@@ -15,7 +15,7 @@
     "source": "https://venhub.dev/api/v1/limits"
   },
   "limits.json": {
-    "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
+    "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors. Free for personal use, no credit needed. If you publish this data or use it in a public project, please add a visible link: \"Data from VenHub\" (https://venhub.dev). A nofollow link is fine.",
     "columns": [
       "id",
       "vendor",
@@ -30,7 +30,7 @@
     "source": "https://venhub.dev/api/v1/limits"
   },
   "models.json": {
-    "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
+    "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors. Free for personal use, no credit needed. If you publish this data or use it in a public project, please add a visible link: \"Data from VenHub\" (https://venhub.dev). A nofollow link is fine.",
     "columns": [
       "id",
       "vendor",
@@ -50,7 +50,7 @@
     "source": "https://venhub.dev/api/v1/news"
   },
   "resets.csv": {
-    "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
+    "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors. Free for personal use, no credit needed. If you publish this data or use it in a public project, please add a visible link: \"Data from VenHub\" (https://venhub.dev). A nofollow link is fine.",
     "columns": [
       "id",
       "vendor",
@@ -67,7 +67,7 @@
     "source": "https://venhub.dev/api/v1/resets"
   },
   "resets.json": {
-    "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
+    "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors. Free for personal use, no credit needed. If you publish this data or use it in a public project, please add a visible link: \"Data from VenHub\" (https://venhub.dev). A nofollow link is fine.",
     "columns": [
       "id",
       "vendor",
