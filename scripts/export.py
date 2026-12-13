@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Export Headroom open data from the public API into data/.
+"""Export VenHub open data from the public API into data/.
 
 Python 3.11, standard library only.
 
-    python3 scripts/export.py [--base https://headroomai.dev] [--out data]
+    python3 scripts/export.py [--base https://venhub.dev] [--out data]
 
 Writes resets.json/.csv, limits.json/.csv, models.json and metadata.json. Only ids, vendor, class, scope, dates,
-source URLs, author handles and Headroom's own generated model titles are exported: free text from posts and
+source URLs, author handles and VenHub's own generated model titles are exported: free text from posts and
 announcements (the API's `text` fields, vendor headlines) is never written, because the post authors own it.
 Each JSON file is an object carrying the API's attribution string and the data licence next to its `data` array;
 metadata.json carries the same for the CSV files. Generated timestamps are never written, so unchanged
@@ -25,7 +25,7 @@ import urllib.error
 import urllib.request
 from urllib.parse import urlparse
 
-UA = "headroomai-export/1"
+UA = "venhub-export/1"
 
 # Whitelists. No free-text column (text, summary, body, quote) may ever be added here: post texts belong to their
 # authors and are outside the data licence.
@@ -35,10 +35,10 @@ MODEL_COLS = ["id", "vendor", "at", "title", "url", "product", "version", "model
               "date_only", "no_date"]
 FREE_TEXT = {"text", "summary", "body", "quote"}
 assert not FREE_TEXT & set(RESET_COLS + LIMIT_COLS + MODEL_COLS)
-# Headroom's own model title is "<model name> is out" (newsTitle in the site); any other title is a vendor headline.
+# VenHub's own model title is "<model name> is out" (newsTitle in the site); any other title is a vendor headline.
 OWN_TITLE_SUFFIX = " is out"
 
-LICENSE = "CC BY 4.0 for Headroom's own contributions; other records keep their sources' terms. See LICENSE-DATA."
+LICENSE = "CC BY 4.0 for VenHub's own contributions; other records keep their sources' terms. See LICENSE-DATA."
 LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/"
 NOTICE = ("Post and announcement texts are omitted. When present, `url` links to the available source. "
           "The API supplies `attribution`. See README.md for the reuse credit line.")
@@ -73,7 +73,7 @@ def envelope_data(path: str, status: int, body: object) -> list:
     if status != 200:
         raise ExportError(f"{path}: HTTP {status}")
     if not isinstance(body, dict) or "data" not in body or "api_version" not in body:
-        raise ExportError(f"{path}: not a Headroom envelope")
+        raise ExportError(f"{path}: not a VenHub envelope")
     if not isinstance(body["data"], list):
         raise ExportError(f"{path}: data is not a list")
     return body["data"]
@@ -217,7 +217,7 @@ def build(base: str, out: str) -> dict[str, str]:
     models = order(dedupe(models))
     dropped = sum(1 for m in models if m["title"] is None)
     if dropped:
-        log(f"note: {dropped} model title(s) are vendor headlines, not Headroom's own; exported as null")
+        log(f"note: {dropped} model title(s) are vendor headlines, not VenHub's own; exported as null")
     m_resets, m_limits, m_models = meta(base, reset_ep, reset_attr), meta(base, "/api/v1/limits", limit_attr), \
         meta(base, "/api/v1/news", news_attr)
     metadata = {name: {**m, "columns": cols} for name, m, cols in (
@@ -254,7 +254,7 @@ def write_all(out: str, files: dict[str, str]) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--base", default="https://headroomai.dev", help="API origin (default: %(default)s)")
+    ap.add_argument("--base", default="https://venhub.dev", help="API origin (default: %(default)s)")
     ap.add_argument("--out", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"),
                     help="output directory (default: data/ next to scripts/)")
     args = ap.parse_args()

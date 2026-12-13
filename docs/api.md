@@ -1,6 +1,6 @@
-# Headroom API
+# VenHub API
 
-Free, read-only, no key. Base URL: `https://headroomai.dev`. The machine-readable description is [openapi.json](https://headroomai.dev/api/v1/openapi.json) (OpenAPI 3.1). Short index for language-model tools: <https://headroomai.dev/llms.txt>.
+Free, read-only, no key. Base URL: `https://venhub.dev`. The machine-readable description is [openapi.json](https://venhub.dev/api/v1/openapi.json) (OpenAPI 3.1). Short index for language-model tools: <https://venhub.dev/llms.txt>.
 
 All endpoints answer `GET` and `HEAD` only. CORS is enabled.
 
@@ -10,7 +10,7 @@ All endpoints answer `GET` and `HEAD` only. CORS is enabled.
 - Every response has an `ETag`. Send it back as `If-None-Match` and you get `304 Not Modified` with no body.
 - Too many requests from one address return `429` with `Retry-After: 60`.
 - Within v1 changes are additive: new fields and endpoints may appear, so ignore fields you do not know. A breaking change ships as `/api/v2`, and v1 stays available for at least 90 days after that.
-- Please credit the data with the credit line in the [README](../README.md#open-data) (also in [ATTRIBUTION.md](../ATTRIBUTION.md)): it names Headroom, links <https://headroomai.dev>.
+- Please credit the data with the credit line in the [README](../README.md#open-data) (also in [ATTRIBUTION.md](../ATTRIBUTION.md)): it names VenHub, links <https://venhub.dev>.
 
 ## Endpoints
 
@@ -35,7 +35,7 @@ Vendor ids: `claude`, `codex`, `gemini`, `grok`, `kimi`, `glm`, `qwen`, `musecod
 JSON endpoints under `/api/v1/` (except `openapi.json`) return one envelope:
 
 ```json
-{"api_version": "1", "generated_at": "2026-11-30T04:21:52.501Z", "data": [], "attribution": "Compiled by Headroom (https://headroomai.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors."}
+{"api_version": "1", "generated_at": "2026-11-30T04:21:52.501Z", "data": [], "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors."}
 ```
 
 Times are UTC, ISO 8601. The examples below are trimmed. The envelope reproduces the live API’s attribution text. For source details, use the individual record’s URL. The site’s limit-change archive also labels secondary reporting. For reuse, see the repository's [credit line](../ATTRIBUTION.md).
@@ -63,7 +63,7 @@ Times are UTC, ISO 8601. The examples below are trimmed. The envelope reproduces
 | `stats.days_since` | number or null | Days since the last reset, one decimal |
 | `stats.mean_gap_days` | number or null | Mean gap between confirmed resets |
 | `stats.longest_gap_days` | number or null | Longest gap between confirmed resets |
-| `stats.since` | string or null | Time of the first reset Headroom tracked |
+| `stats.since` | string or null | Time of the first reset VenHub tracked |
 | `next_reset` | object or null | `state` (`scheduled` or `announced`), `at`, `url`, `author` (the last three may be null) |
 | `reset_chance` | object or null | `percent`, `level`, `expires_at`; only while it applies |
 | `freshness` | object | `state` (`fresh`, `stale` or `unknown`), `checked_at`, `stale_after_minutes` |
@@ -146,7 +146,7 @@ Usage-limit changes. Fields include `id`, `vendor`, `at`, `text`, `url`, `author
 
 ## Feeds
 
-`/feeds/all.atom` and `/feeds/all.rss` carry all event types. Per tool: `/feeds/<vendor>.atom` and `/feeds/<vendor>.rss` (for example `/feeds/claude.atom`). Per topic: `/feeds/resets.rss`, `/feeds/limits.rss`, `/feeds/news.rss`. Cache 900 s. In Slack: `/feed subscribe https://headroomai.dev/feeds/all.atom`. Zapier, IFTTT and n8n can use their RSS trigger.
+`/feeds/all.atom` and `/feeds/all.rss` carry all event types. Per tool: `/feeds/<vendor>.atom` and `/feeds/<vendor>.rss` (for example `/feeds/claude.atom`). Per topic: `/feeds/resets.rss`, `/feeds/limits.rss`, `/feeds/news.rss`. Cache 900 s. In Slack: `/feed subscribe https://venhub.dev/feeds/all.atom`. Zapier, IFTTT and n8n can use their RSS trigger.
 
 ## Badges
 

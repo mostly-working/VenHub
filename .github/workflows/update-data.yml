@@ -30,8 +30,8 @@ jobs:
             echo "No changes."
             exit 0
           fi
-          git config user.name "headroom-bot"
-          git config user.email "noreply@headroomai.dev"
+          git config user.name "venhub-bot"
+          git config user.email "noreply@venhub.dev"
           git add data
           git commit -m "data: update $(date -u +%Y-%m-%d)"
           git push

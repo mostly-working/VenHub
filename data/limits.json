@@ -1,5 +1,5 @@
 {
-  "attribution": "Compiled by Headroom (https://headroomai.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
+  "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
   "data": [
     {
       "at": "2026-12-07T01:43:28.000Z",
@@ -906,8 +906,8 @@
       "vendor": "gemini"
     }
   ],
-  "license": "CC BY 4.0 for Headroom's own contributions; other records keep their sources' terms. See LICENSE-DATA.",
+  "license": "CC BY 4.0 for VenHub's own contributions; other records keep their sources' terms. See LICENSE-DATA.",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "notice": "Post and announcement texts are omitted. When present, `url` links to the available source. The API supplies `attribution`. See README.md for the reuse credit line.",
-  "source": "https://headroomai.dev/api/v1/limits"
+  "source": "https://venhub.dev/api/v1/limits"
 }
