@@ -11,7 +11,7 @@ The AI vendor hub: a dashboard for the AI coding subscriptions you use. See when
   </picture>
 </a>
 
-Screenshots and examples captured December 10, 2026 (Pacific time). Pick your providers to see their last announced reset, next-reset estimate and reset history.
+Screenshots and examples captured December 12, 2026 (Pacific time). Pick your providers to see their last announced reset, next-reset estimate and reset history.
 
 ## When might Claude or Codex limits reset?
 
@@ -19,7 +19,7 @@ VenHub’s AI usage-limit reset tracker covers extra resets announced by provide
 
 [![Claude dashboard close-up showing the last reset date, next-reset probabilities, extra usage and the usual gap between resets](docs/img/tour-forecast.png)](https://venhub.dev/claude)
 
-In the December 10 capture, Claude was at **36% within 7 days** and **85% within 30 days**. The **Extra usage** figure answers a separate question. It estimates how much past resets added for someone who reached the limit before each reset. Open a marked day on the live page to see the announcement and who it applied to. A **banked reset** can be redeemed during the provider’s stated window. Your provider account shows your remaining quota.
+In the December 12 capture, Claude was at **35% within 7 days** and **85% within 30 days**. The **Extra usage** figure answers a separate question. It estimates how much past resets added for someone who reached the limit before each reset. Open a marked day on the live page to see the announcement and who it applied to. A **banked reset** can be redeemed during the provider’s stated window. Your provider account shows your remaining quota.
 
 ## Track AI plan and usage-limit changes
 
@@ -37,7 +37,7 @@ Open the [AI coding plan comparison](https://venhub.dev/compare?c=claude,codex,g
 
 ### Find a plan within your budget
 
-On [Plans and prices](https://venhub.dev/compare/plans#ladder), pick a monthly budget and optionally require a coding agent. In the December 10 example, **Up to $25** with the agent toggle returned **15 plans**. The table also tells you which plans publish a numerical allowance.
+On [Plans and prices](https://venhub.dev/compare/plans#ladder), pick a monthly budget and optionally require a coding agent. In the December 12 example, **Up to $25** with the agent toggle returned **15 plans**. The table also tells you which plans publish a numerical allowance.
 
 [![Plan finder with Up to $25 and Includes the coding agent selected](docs/img/tour-plans.png)](https://venhub.dev/compare/plans#ladder)
 
