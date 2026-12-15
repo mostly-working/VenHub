@@ -2,6 +2,14 @@
   "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors. Free for personal use, no credit needed. If you publish this data or use it in a public project, please add a visible link: \"Data from VenHub\" (https://venhub.dev). A nofollow link is fine.",
   "data": [
     {
+      "at": "2026-12-14T18:00:00.000Z",
+      "author": null,
+      "date_only": true,
+      "id": 4512,
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+      "vendor": "codex"
+    },
+    {
       "at": "2026-12-07T01:43:28.000Z",
       "author": "OfficialLoganK",
       "date_only": false,
