@@ -39,19 +39,6 @@
       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-flash",
       "vendor": "qwen",
       "version": null
-    },
-    {
-      "at": "2026-12-08T15:54:42.447Z",
-      "date_only": false,
-      "id": 4347,
-      "model_id": "muse-ember-1.1",
-      "no_date": true,
-      "notes_url": "https://dev.meta.ai/docs/models",
-      "product": "Muse Code",
-      "title": "Muse Ember 1.1 is out",
-      "url": "https://dev.meta.ai/docs/models",
-      "vendor": "musecode",
-      "version": null
     }
   ],
   "license": "CC BY 4.0 for VenHub's own contributions; other records keep their sources' terms. See LICENSE-DATA.",
