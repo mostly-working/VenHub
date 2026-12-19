@@ -13,32 +13,6 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "vendor": "codex",
       "version": null
-    },
-    {
-      "at": "2026-12-08T23:59:59.000Z",
-      "date_only": true,
-      "id": 4345,
-      "model_id": "qwen3.7-plus",
-      "no_date": false,
-      "notes_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
-      "product": "Qwen",
-      "title": "Qwen3.7 Plus is out",
-      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-7-plus",
-      "vendor": "qwen",
-      "version": null
-    },
-    {
-      "at": "2026-12-08T23:59:59.000Z",
-      "date_only": true,
-      "id": 4346,
-      "model_id": "qwen3.8-flash",
-      "no_date": false,
-      "notes_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
-      "product": "Qwen",
-      "title": "Qwen3.8 Flash is out",
-      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-flash",
-      "vendor": "qwen",
-      "version": null
     }
   ],
   "license": "CC BY 4.0 for VenHub's own contributions; other records keep their sources' terms. See LICENSE-DATA.",
