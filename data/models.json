@@ -2,15 +2,41 @@
   "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors. Free for personal use, no credit needed. If you publish this data or use it in a public project, please add a visible link: \"Data from VenHub\" (https://venhub.dev). A nofollow link is fine.",
   "data": [
     {
-      "at": "2026-12-11T19:00:00.000Z",
+      "at": "2026-12-21T00:00:00.000Z",
       "date_only": false,
-      "id": 4501,
-      "model_id": "gpt-6.3-astra",
+      "id": 4556,
+      "model_id": null,
       "no_date": false,
       "notes_url": null,
       "product": "OpenAI",
       "title": null,
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "vendor": "codex",
+      "version": null
+    },
+    {
+      "at": "2026-12-21T00:00:00.000Z",
+      "date_only": true,
+      "id": 4558,
+      "model_id": null,
+      "no_date": false,
+      "notes_url": null,
+      "product": "Kimi",
+      "title": null,
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "vendor": "kimi",
+      "version": null
+    },
+    {
+      "at": "2026-12-18T08:00:00.000Z",
+      "date_only": false,
+      "id": 4557,
+      "model_id": null,
+      "no_date": false,
+      "notes_url": null,
+      "product": "OpenAI",
+      "title": null,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "vendor": "codex",
       "version": null
     }
