@@ -2,6 +2,26 @@
   "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors. Free for personal use, no credit needed. If you publish this data or use it in a public project, please add a visible link: \"Data from VenHub\" (https://venhub.dev). A nofollow link is fine.",
   "data": [
     {
+      "at": "2026-12-24T22:51:24.000Z",
+      "author": "_mohansolo",
+      "class": "regular",
+      "date_only": false,
+      "id": 4572,
+      "scope": null,
+      "url": "https://x.com/_mohansolo/status/2136233307503525904",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-12-21T19:00:00.000Z",
+      "author": null,
+      "class": "banked",
+      "date_only": true,
+      "id": 4575,
+      "scope": "Pro, Max, Ultra, Team and Enterprise seats",
+      "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "vendor": "claude"
+    },
+    {
       "at": "2026-12-19T22:21:11.000Z",
       "author": "thsottiaux",
       "class": "regular",
