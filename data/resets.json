@@ -2,6 +2,26 @@
   "attribution": "Compiled by VenHub (https://venhub.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors. Free for personal use, no credit needed. If you publish this data or use it in a public project, please add a visible link: \"Data from VenHub\" (https://venhub.dev). A nofollow link is fine.",
   "data": [
     {
+      "at": "2026-12-30T01:37:03.000Z",
+      "author": "thsottiaux",
+      "class": "regular",
+      "date_only": false,
+      "id": 4599,
+      "scope": null,
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "author": "thsottiaux",
+      "class": "regular",
+      "date_only": false,
+      "id": 4603,
+      "scope": null,
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "vendor": "codex"
+    },
+    {
       "at": "2026-12-28T21:11:06.000Z",
       "author": "_mohansolo",
       "class": "regular",
@@ -10,6 +30,36 @@
       "scope": null,
       "url": "https://x.com/_mohansolo/status/2137657618319728735",
       "vendor": "gemini"
+    },
+    {
+      "at": "2026-12-28T00:04:56.000Z",
+      "author": "thsottiaux",
+      "class": "regular",
+      "date_only": false,
+      "id": 4602,
+      "scope": null,
+      "url": "https://x.com/thsottiaux/status/2137338978378641753",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-12-27T01:21:52.000Z",
+      "author": "thsottiaux",
+      "class": "regular",
+      "date_only": false,
+      "id": 4601,
+      "scope": null,
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-12-25T22:49:47.000Z",
+      "author": "thsottiaux",
+      "class": "regular",
+      "date_only": false,
+      "id": 4600,
+      "scope": null,
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "vendor": "codex"
     },
     {
       "at": "2026-12-24T22:51:24.000Z",
